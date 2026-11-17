@@ -153,13 +153,9 @@ const backward = (network: Network, inputs: number[], targets: number, learningR
 
 }// /backward
 
-const xorData = [
-    { inputs: [0, 0], targets: [0] },
-    { inputs: [0, 1], targets: [1] },
-    { inputs: [1, 0], targets: [1] },
-    { inputs: [1, 1], targets: [0] },
-];
+import data from './data.json'
 
+const xorData : any  = data
 const network = createNetwork([2, 4, 1]);
 const maxEpoch = 100000;
 let intialEpoch = 0
